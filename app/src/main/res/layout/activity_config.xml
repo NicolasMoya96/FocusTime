@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Título del formulario -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configuración del Timer"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1976D2"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Campo: Nombre del usuario -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tu nombre:"
+            android:textSize="16sp"
+            android:textColor="#424242"/>
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ingresa tu nombre"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Campo: Tiempo de trabajo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tiempo de trabajo (minutos):"
+            android:textSize="16sp"
+            android:textColor="#424242"/>
+
+        <EditText
+            android:id="@+id/etTiempoTrabajo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: 25"
+            android:inputType="number"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Campo: Tiempo de descanso -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tiempo de descanso (minutos):"
+            android:textSize="16sp"
+            android:textColor="#424242"/>
+
+        <EditText
+            android:id="@+id/etTiempoDescanso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: 5"
+            android:inputType="number"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Campo: Objetivo -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Objetivo/Tarea:"
+            android:textSize="16sp"
+            android:textColor="#424242"/>
+
+        <EditText
+            android:id="@+id/etObjetivo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Estudiar para el examen"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- RadioButtons: Categoría -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Categoría:"
+            android:textSize="16sp"
+            android:textColor="#424242"
+            android:layout_marginBottom="5dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgCategoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbEstudio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Estudio"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/rbTrabajo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trabajo"/>
+
+            <RadioButton
+                android:id="@+id/rbGym"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gym/Deporte"/>
+
+            <RadioButton
+                android:id="@+id/rbVideojuegos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Videojuegos"/>
+        </RadioGroup>
+
+        <!-- CheckBoxes: Opciones -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Opciones:"
+            android:textSize="16sp"
+            android:textColor="#424242"
+            android:layout_marginBottom="5dp"/>
+
+        <CheckBox
+            android:id="@+id/cbAlarma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activar alarma sonora"
+            android:checked="true"/>
+
+        <CheckBox
+            android:id="@+id/cbNotificaciones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mostrar mensajes motivacionales"
+            android:checked="true"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Botón Iniciar Timer -->
+        <Button
+            android:id="@+id/btnIniciarTimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Iniciar Timer"
+            android:textSize="18sp"
+            android:backgroundTint="#4CAF50"/>
+
+    </LinearLayout>
+</ScrollView>
